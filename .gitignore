@@ -1,0 +1,4 @@
+node_modules/
+
+# Advent of Code asks participants not to share puzzle inputs
+input.txt
